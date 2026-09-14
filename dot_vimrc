@@ -148,6 +148,8 @@ Plug 'joshdick/onedark.vim'
 Plug 'tomasr/molokai'
 Plug 'vim-python/python-syntax'
 Plug 'easymotion/vim-easymotion'
+Plug 'tpope/vim-surround'
+Plug 'tpope/vim-commentary'
 
 call plug#end()
 
