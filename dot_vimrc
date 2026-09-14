@@ -154,8 +154,23 @@ Plug 'tpope/vim-commentary'
 call plug#end()
 
 " Lightline appearance
+
+" Display file formats as LF/CRLF/CR instead of unix/dos/mac in Lightline
+function! LightlineFileformat()
+    if &fileformat ==# 'unix'
+        return 'LF'
+    elseif &fileformat ==# 'dos'
+        return 'CRLF'
+    elseif &fileformat ==# 'mac'
+        return 'CR'
+    endif
+endfunction
+
 let g:lightline = {
       \ 'colorscheme': 'one',
+      \ 'component_function': {
+      \   'fileformat': 'LightlineFileformat',
+      \ },
       \ }
 
 " Use Molokai as the main Vim colorscheme
