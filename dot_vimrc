@@ -92,6 +92,9 @@ nnoremap <leader>n :NERDTreeToggle<CR>
 set ttimeout
 set ttimeoutlen=50
 
+" Change/delete text without overwriting the current yank with Space + c/d
+nnoremap <leader>c "_c
+nnoremap <leader>d "_d
 " ============================
 " Search Configuration
 " ============================
