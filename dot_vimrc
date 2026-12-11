@@ -95,6 +95,12 @@ set ttimeoutlen=50
 " Change/delete text without overwriting the current yank with Space + c/d
 nnoremap <leader>c "_c
 nnoremap <leader>d "_d
+
+" Move the current line up/down with Option + Up/Down (Normal mode)
+" Map the escape sequences sent by the macOS terminal directly
+execute "nnoremap \e[1;9A :move -2<CR>"
+execute "nnoremap \e[1;9B :move +1<CR>"
+
 " ============================
 " Search Configuration
 " ============================
